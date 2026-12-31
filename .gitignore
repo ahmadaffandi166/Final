@@ -14,8 +14,8 @@
 [Ll]ogs/
 [Uu]ser[Ss]ettings/
 
-Final/Assets/OnlineAssets/
-Final/Assets/OnlineAssets.meta
+/Final/Assets/OnlineAssets/
+/Final/Assets/OnlineAssets.meta
 
 *.log
 
