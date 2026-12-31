@@ -1,7 +1,11 @@
 {
   "dependencies": {
     "com.unity.ai.navigation": {
+<<<<<<< Updated upstream
       "version": "2.0.12",
+=======
+      "version": "2.0.11",
+>>>>>>> Stashed changes
       "depth": 0,
       "source": "registry",
       "dependencies": {
@@ -20,7 +24,11 @@
       "url": "https://packages.unity.com"
     },
     "com.unity.collab-proxy": {
+<<<<<<< Updated upstream
       "version": "2.12.4",
+=======
+      "version": "2.11.4",
+>>>>>>> Stashed changes
       "depth": 0,
       "source": "registry",
       "dependencies": {},
@@ -151,7 +159,11 @@
       }
     },
     "com.unity.test-framework.performance": {
+<<<<<<< Updated upstream
       "version": "3.3.0",
+=======
+      "version": "3.2.0",
+>>>>>>> Stashed changes
       "depth": 3,
       "source": "registry",
       "dependencies": {
@@ -161,7 +173,11 @@
       "url": "https://packages.unity.com"
     },
     "com.unity.timeline": {
+<<<<<<< Updated upstream
       "version": "1.8.12",
+=======
+      "version": "1.8.11",
+>>>>>>> Stashed changes
       "depth": 0,
       "source": "registry",
       "dependencies": {

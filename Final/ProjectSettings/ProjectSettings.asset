@@ -4,7 +4,11 @@
 PlayerSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 28
+<<<<<<< Updated upstream
   productGUID: 44b4e286fa1ee894c9a8d2bb62f83710
+=======
+  productGUID: e1c7d1e2826fdfb4a97be7085a311b7b
+>>>>>>> Stashed changes
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -923,11 +927,19 @@ PlayerSettings:
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
   enableDirectStorage: 0
+<<<<<<< Updated upstream
   cloudProjectId: 67c1bc0b-eee9-4345-9c0e-595ea21a0118
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
   projectName: Final
   organizationId: ahmad_affandi123
+=======
+  cloudProjectId: 00488c71-28ac-4614-a4fb-c3a1dde5fc68
+  framebufferDepthMemorylessMode: 0
+  qualitySettingsNames: []
+  projectName: Final
+  organizationId: ahmadaffandi164
+>>>>>>> Stashed changes
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}
